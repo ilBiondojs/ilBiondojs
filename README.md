@@ -6,8 +6,7 @@ I'm a developer passionate about programming, technology, and creative solutions
 ---
 
 ## 👨‍💻 **About Me**
-- 🎓 A student at **SPSE** combining a love for sports and technology.  
-- 🏢 Founder & CEO of **JAWS Developers**, specializing in IT consulting and software development.  
+- 🏢 Founder **JAWS Developers**, specializing in IT consulting and software development.  
 - 🌍 Based in **Giubiasco, Switzerland**.  
 - 🏃‍♂️ A sports enthusiast always looking for smart and efficient solutions.
 
